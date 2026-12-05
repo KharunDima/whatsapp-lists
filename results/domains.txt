@@ -1,15 +1,18 @@
 # Domain Scanner Results
-# Generated: 2026-12-05 06:23:38
-# Total domains with IP addresses: 543
+# Generated: 2026-12-05 19:59:52
+# Total domains with IP addresses: 611
 ##################################################
 
+360.fb.com
 360video.fb.com
 360videos.fb.com
 access.fb.com
 agencies.fb.com
 ai.fb.com
+alpha.facebook.com
 an.facebook.com
 apacpolicy.fb.com
+api.facebook.com
 api.fbcdn.net
 api.whatsapp.com
 api.whatsapp.net
@@ -27,6 +30,7 @@ aprende-dev.fb.com
 aprende-preprod.fb.com
 aprende-uat.fb.com
 aprende-usdev.fb.com
+aprende-uspreprod.fb.com
 aprende-usuat.fb.com
 aprende.fb.com
 ar.facebookbrand-2018-dev.fb.com
@@ -41,6 +45,8 @@ au.yearinreview.fb.com
 australia.fb.com
 b.whatsapp.com
 belajarmenjaga.fb.com
+beta.facebook.com
+bigzipfiles.facebook.com
 binario-f.fb.com
 binariof.fb.com
 blog.whatsapp.com
@@ -57,11 +63,12 @@ chat.whatsapp.com
 cityguides.fb.com
 classof2020.fb.com
 communities.fb.com
-connectivity.fb.com
+connect.facebook.com
 content.fb.com
 contentdistributionpolicies.fb.com
 contentdistributionpolicy.fb.com
 counterspeech.fb.com
+cstools.facebook.com
 da-dk.facebookbrand-2018-dev.fb.com
 da-dk.facebookbrand-2018-preprod.fb.com
 da-dk.facebookbrand-2018-release.fb.com
@@ -89,6 +96,7 @@ digitalskillsus.fb.com
 digitaltraining.fb.com
 diversity.fb.com
 diversityreport.fb.com
+dns.facebook.com
 donations.fb.com
 ds1-dev.fb.com
 ds1-preprod.fb.com
@@ -99,9 +107,8 @@ ds1-usuat.fb.com
 ds2-dev.fb.com
 ds2-preprod.fb.com
 edu.fb.com
-ehrenamt.fb.com
+education.fb.com
 en.facebookbrand-2018-dev.fb.com
-en.facebookbrand-2018-preprod.fb.com
 en.facebookbrand-2018-release.fb.com
 en.facebookbrand-2018.fb.com
 en.facebookbrand-preprod.fb.com
@@ -122,6 +129,7 @@ es.facebookbrand-preprod.fb.com
 es.facebookbrand-release.fb.com
 es.newsroom.fb.com
 es.sustainability.fb.com
+es.techprep.fb.com
 es.yearinreview.fb.com
 eshub.fb.com
 espana.fb.com
@@ -132,6 +140,7 @@ eu.fb.com
 europeanunion.fb.com
 events.fb.com
 expresswifi.fb.com
+extern.facebook.com
 external.xx.fbcdn.net
 f1-dev.fb.com
 f1-preprod.fb.com
@@ -139,13 +148,23 @@ f1-uat.fb.com
 f1-usdev.fb.com
 f1-uspreprod.fb.com
 facebook360.fb.com
+facebookbrand-2018-dev.fb.com
 facebookbrand-2018-preprod.fb.com
 facebookbrand-2018-release.fb.com
+facebookbrand-2018.fb.com
 facebookbrand-dev.fb.com
 facebookbrand-preprod.fb.com
 facebookbrand-release.fb.com
 facebookforums.fb.com
 facebookinnigeria.fb.com
+fb.alpha.facebook.com
+fb.alpha.facebook.comfb.alpha.facebook.com
+fb.beta.facebook.com
+fb.beta.facebook.comfb.beta.facebook.com
+fb.m.alpha.facebook.com
+fb.m.alpha.facebook.comfb.m.alpha.facebook.com
+fb.m.beta.facebook.com
+fb.m.beta.facebook.comfb.m.beta.facebook.com
 fbindia.fb.com
 formation.fb.com
 forwardtogether.fb.com
@@ -174,6 +193,7 @@ groups.fb.com
 gs.fb.com
 hacktober.fb.com
 hardquestionstour.fb.com
+hr.facebook.com
 impara-dev.fb.com
 impara-preprod.fb.com
 impara-uat.fb.com
@@ -189,6 +209,11 @@ initiatives.france.fb.com
 insights.fb.com
 inspired.fb.com
 instantarticles.fb.com
+intern.facebook.com
+interngraph.prod.scgraph.facebook.com
+interngraph.scgraph.facebook.com
+interngraph.staging.scgraph.facebook.com
+internmc.facebook.com
 istasyon.fb.com
 it.facebookbrand-2018-dev.fb.com
 it.facebookbrand-2018-preprod.fb.com
@@ -214,6 +239,7 @@ ko-kr.facebookbrand-2018-release.fb.com
 ko-kr.facebookbrand-2018.fb.com
 ko-kr.facebookbrand-preprod.fb.com
 ko-kr.facebookbrand-release.fb.com
+ko.newsroom.fb.com
 korea.fb.com
 kr.yearinreview.fb.com
 l1-dev.fb.com
@@ -222,6 +248,7 @@ l1-uat.fb.com
 l1-usdev.fb.com
 l1-uspreprod.fb.com
 l1-usuat.fb.com
+latest.facebook.com
 ldnlab.fb.com
 ldnlabcreators.fb.com
 learn-us-dev.fb.com
@@ -235,8 +262,22 @@ learntoprotect.fb.com
 lerequest-lookaside.fb.com
 lerequest.fb.com
 lernen.fb.com
+lite.facebook.com
 live.fb.com
+login.beta.facebook.com
+login.facebook.com
 ltam.newsroom.fb.com
+m.alpha.facebook.com
+m.alpha.facebook.comm.alpha.facebook.com
+m.beta.facebook.com
+m.beta.facebook.comm.beta.facebook.com
+m.facebook.com
+m.intern.facebook.com
+m.intern.facebook.comm.intern.facebook.com
+m.internmc.facebook.com
+m.internmc.facebook.comm.internmc.facebook.com
+m.prod.facebook.com
+m.prod.facebook.comm.prod.facebook.com
 madeby.fb.com
 madebyyou.fb.com
 managingbias.fb.com
@@ -247,6 +288,7 @@ messengerplatform.fb.com
 mexico.fb.com
 mmg-fna.whatsapp.net
 mmg.whatsapp.net
+msgin-regional.vvv.facebook.com
 mx.yearinreview.fb.com
 newsfeed.fb.com
 newsroom.fb.com
@@ -262,6 +304,7 @@ nonprofits.fb.com
 npe.fb.com
 oculusforbusiness.fb.com
 oculusweb.fb.com
+p.facebook.com
 peoplepractices.fb.com
 phabricator.cstools.fb.com
 phabricator.intern.fb.com
@@ -285,6 +328,9 @@ politics.fb.com
 polska.fb.com
 post.update.fbsbx.com
 pps.whatsapp.net
+prod.facebook.com
+prod.scgraph.facebook.com
+prod.workplace.com
 przestrzen.fb.com
 pt-br.facebookbrand-2018-dev.fb.com
 pt-br.facebookbrand-2018-preprod.fb.com
@@ -298,7 +344,8 @@ pt-pt.facebookbrand-2018-release.fb.com
 pt-pt.facebookbrand-2018.fb.com
 pt-pt.facebookbrand-preprod.fb.com
 pt-pt.facebookbrand-release.fb.com
-research.fb.com
+register.facebook.com
+register.new.facebook.com
 rightsmanager.fb.com
 rozwoj-dev.fb.com
 rozwoj-preprod.fb.com
@@ -310,18 +357,36 @@ rozwoj.fb.com
 ru.facebookbrand-2018-dev.fb.com
 ru.facebookbrand-2018-preprod.fb.com
 ru.facebookbrand-2018-release.fb.com
+ru.facebookbrand-2018.fb.com
 ru.facebookbrand-preprod.fb.com
 ru.facebookbrand-release.fb.com
 s.update.fbsbx.com
+scgraph.facebook.com
 search.fb.com
+secure.alpha.facebook.com
+secure.alpha.facebook.comsecure.alpha.facebook.com
+secure.beta.facebook.com
+secure.beta.facebook.comsecure.beta.facebook.com
+secure.facebook.com
+secure.intern.facebook.com
+secure.intern.facebook.comsecure.intern.facebook.com
+secure.internmc.facebook.com
+secure.latest.facebook.com
+secure.latest.facebook.comsecure.latest.facebook.com
+secure.prod.facebook.com
+secure.prod.facebook.comsecure.prod.facebook.com
+secure.trunkstable.facebook.com
+secure.trunkstable.facebook.comsecure.trunkstable.facebook.com
 seformer.fb.com
 sheleadstechin.fb.com
 shemeansbusiness.fb.com
-signal.fb.com
+shortwave.facebook.com
+smtpin.vvv.facebook.com
 socialgood.fb.com
 spain.fb.com
 sparkar-partners.fb.com
 sparkar.fb.com
+ssl.facebook.com
 startup.fb.com
 startupgarage.fb.com
 startuphub.fb.com
@@ -333,6 +398,7 @@ su1-dev.fb.com
 su1-preprod.fb.com
 su1-uat.fb.com
 su1-usdev.fb.com
+su1-uspreprod.fb.com
 su1-usuat.fb.com
 surround360.fb.com
 sustainabilitybeta.fb.com
@@ -354,6 +420,7 @@ tr.facebookbrand-2018-release.fb.com
 tr.facebookbrand-2018.fb.com
 tr.facebookbrand-preprod.fb.com
 tr.facebookbrand-release.fb.com
+trunkstable.facebook.com
 uk.yearinreview.fb.com
 v.whatsapp.com
 v.whatsapp.net
@@ -386,10 +453,10 @@ www.aprenda.fb.com
 www.aprende-dev.fb.com
 www.aprende-preprod.fb.com
 www.aprende-uat.fb.com
+www.aprende-usdev.fb.com
 www.aprende-uspreprod.fb.com
 www.aprende-usuat.fb.com
 www.aprende.fb.com
-www.asahdigital.fb.com
 www.australia.fb.com
 www.belajarmenjaga.fb.com
 www.binario-f.fb.com
@@ -421,6 +488,7 @@ www.digitaltayo.fb.com
 www.digitaltraining.fb.com
 www.diversity.fb.com
 www.diversityreport.fb.com
+www.donations.fb.com
 www.edu.fb.com
 www.education.fb.com
 www.ehrenamt.fb.com
@@ -433,11 +501,11 @@ www.estacaohack.fb.com
 www.eu-dev.fb.com
 www.eu-preprod.fb.com
 www.eu.fb.com
-www.europeanunion.fb.com
 www.events.fb.com
 www.expresswifi.fb.com
 www.f1-dev.fb.com
 www.f1-preprod.fb.com
+www.facebook.com
 www.facebook360.fb.com
 www.facebookforums.fb.com
 www.fbcdn.net
@@ -490,7 +558,6 @@ www.peoplepractices.fb.com
 www.philippines.fb.com
 www.pilipinas.fb.com
 www.pmp.fb.com
-www.poland.fb.com
 www.politics.fb.com
 www.polska.fb.com
 www.przestrzen.fb.com
@@ -533,6 +600,7 @@ www.zona.fb.com
 yearinreview.fb.com
 your.fb.com
 yourbusinessstory.fb.com
+z.facebook.com
 zh-hans.facebookbrand-2018-dev.fb.com
 zh-hans.facebookbrand-2018-preprod.fb.com
 zh-hans.facebookbrand-2018-release.fb.com
