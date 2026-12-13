@@ -1,6 +1,6 @@
 # Domain Scanner Results
-# Generated: 2026-12-12 05:17:34
-# Total domains with IP addresses: 27
+# Generated: 2026-12-13 04:02:24
+# Total domains with IP addresses: 26
 ##################################################
 
 an.facebook.com
@@ -17,16 +17,15 @@ g.whatsapp.net
 graph-video.facebook.com
 graph.facebook.com
 graph.whatsapp.com
-mmg-fna.whatsapp.net
 mmg.whatsapp.net
 pixel.facebook.com
 post.update.fbsbx.com
 pps.whatsapp.net
 s.update.fbsbx.com
+sha256.xz.fbcdn.netsha256.xz.fbcdn.net
 static.whatsapp.net
 static.xx.fbcdn.net
-t.update.fbsbx.com
 v.whatsapp.com
 v.whatsapp.net
-www.fbcdn.net
+web.whatsapp.com
 www.whatsapp.com
