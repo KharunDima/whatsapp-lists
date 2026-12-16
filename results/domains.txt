@@ -1,6 +1,6 @@
 # Domain Scanner Results
-# Generated: 2026-12-15 09:37:30
-# Total domains with IP addresses: 29
+# Generated: 2026-12-16 05:40:05
+# Total domains with IP addresses: 28
 ##################################################
 
 an.facebook.com
@@ -23,7 +23,6 @@ pixel.facebook.com
 post.update.fbsbx.com
 pps.whatsapp.net
 s.update.fbsbx.com
-sha256.xz.fbcdn.netsha256.xz.fbcdn.net
 static.whatsapp.net
 static.xx.fbcdn.net
 t.update.fbsbx.com
