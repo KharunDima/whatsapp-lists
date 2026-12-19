@@ -1,6 +1,6 @@
 # Domain Scanner Results
-# Generated: 2026-12-19 04:07:31
-# Total domains with IP addresses: 607
+# Generated: 2026-12-19 16:38:31
+# Total domains with IP addresses: 619
 ##################################################
 
 360.fb.com
@@ -13,6 +13,7 @@ alpha.facebook.com
 an.facebook.com
 apacpolicy.fb.com
 api.facebook.com
+api.fbcdn.net
 api.whatsapp.com
 api.whatsapp.net
 apmms.fb.com
@@ -31,6 +32,7 @@ aprende-uat.fb.com
 aprende-usdev.fb.com
 aprende-uspreprod.fb.com
 aprende-usuat.fb.com
+aprende.fb.com
 ar.facebookbrand-2018-dev.fb.com
 ar.facebookbrand-2018-preprod.fb.com
 ar.facebookbrand-2018-release.fb.com
@@ -143,6 +145,7 @@ events.fb.com
 expresswifi.fb.com
 extern.facebook.com
 external.xx.fbcdn.net
+f1-dev.fb.com
 f1-preprod.fb.com
 f1-uat.fb.com
 f1-usdev.fb.com
@@ -223,6 +226,7 @@ it.facebookbrand-preprod.fb.com
 it.facebookbrand-release.fb.com
 it.newsroom.fb.com
 it.yearinreview.fb.com
+italia.fb.com
 italy.fb.com
 ja.facebookbrand-2018-dev.fb.com
 ja.facebookbrand-2018-preprod.fb.com
@@ -281,9 +285,11 @@ madeby.fb.com
 madebyyou.fb.com
 managingbias.fb.com
 media.fb.com
+messenger.fb.com
 messengernews.fb.com
 messengerplatform.fb.com
 mexico.fb.com
+mmg-fna.whatsapp.net
 mmg.whatsapp.net
 msgin-regional.vvv.facebook.com
 mx.yearinreview.fb.com
@@ -412,6 +418,7 @@ tech.fb.com
 techprep.fb.com
 techstart.fb.com
 threatexchange.fb.com
+thrive.fb.com
 tr.facebookbrand-2018-dev.fb.com
 tr.facebookbrand-2018-preprod.fb.com
 tr.facebookbrand-2018-release.fb.com
@@ -463,6 +470,7 @@ www.binariof.fb.com
 www.brasil.fb.com
 www.brazil.fb.com
 www.businesspartners.fb.com
+www.careerconnections.fb.com
 www.cdp.fb.com
 www.cityguides.fb.com
 www.classof2020.fb.com
@@ -484,6 +492,7 @@ www.digitalskillsmichigan.fb.com
 www.digitalskillsus.fb.com
 www.digitaltayo.fb.com
 www.digitaltraining.fb.com
+www.diversity.fb.com
 www.diversityreport.fb.com
 www.donations.fb.com
 www.edu.fb.com
@@ -523,6 +532,7 @@ www.impara-usuat.fb.com
 www.impara.fb.com
 www.india.fb.com
 www.indiaeconomy.fb.com
+www.indonesia.fb.com
 www.insidefeed.fb.com
 www.insights.fb.com
 www.inspired.fb.com
@@ -587,6 +597,7 @@ www.techprep.fb.com
 www.techstart.fb.com
 www.threatexchange.fb.com
 www.thrive.fb.com
+www.videoapp.fb.com
 www.vrforinclusion.fb.com
 www.wethinkdigital.fb.com
 www.whatsapp.com
@@ -605,6 +616,7 @@ zh-hans.facebookbrand-2018.fb.com
 zh-hans.facebookbrand-preprod.fb.com
 zh-hans.facebookbrand-release.fb.com
 zh-hant.facebookbrand-2018-dev.fb.com
+zh-hant.facebookbrand-2018-preprod.fb.com
 zh-hant.facebookbrand-2018-release.fb.com
 zh-hant.facebookbrand-2018.fb.com
 zh-hant.facebookbrand-preprod.fb.com
