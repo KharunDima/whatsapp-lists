@@ -1,95 +1,59 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T05:03:10.881033",
+    "generated_at": "2026-12-23T18:49:22.234189",
     "target": "whatsapp-mega",
     "description": "WhatsApp domains and networks - ULTIMATE config with historical patterns and complete infrastructure",
     "statistics": {
-      "total_domains_scanned": 18,
-      "domains_with_ips": 8,
-      "domains_without_ips": 10,
-      "unique_ips": 7,
-      "ipv4_count": 5,
-      "ipv6_count": 2,
+      "total_domains_scanned": 15,
+      "domains_with_ips": 4,
+      "domains_without_ips": 11,
+      "unique_ips": 5,
+      "ipv4_count": 1,
+      "ipv6_count": 4,
       "ipv4_networks": 15,
       "ipv6_networks": 3
     }
   },
   "domains_with_ips": [
     {
-      "domain": "v.whatsapp.com",
+      "domain": "mmg.whatsapp.net",
       "ips": [
-        "57.145.25.32"
+        "57.144.23.32",
+        "2a03:2880:f381:120:face:b00c:0:167"
       ],
       "ipv4_count": 1,
-      "ipv6_count": 0,
+      "ipv6_count": 1,
       "has_ips": true
     },
     {
-      "domain": "call.whatsapp.com",
+      "domain": "v.whatsapp.net",
       "ips": [
-        "57.145.25.32"
-      ],
-      "ipv4_count": 1,
-      "ipv6_count": 0,
-      "has_ips": true
-    },
-    {
-      "domain": "external.xx.fbcdn.net",
-      "ips": [
-        "157.240.11.22"
-      ],
-      "ipv4_count": 1,
-      "ipv6_count": 0,
-      "has_ips": true
-    },
-    {
-      "domain": "s.update.fbsbx.com",
-      "ips": [
-        "157.240.11.17"
-      ],
-      "ipv4_count": 1,
-      "ipv6_count": 0,
-      "has_ips": true
-    },
-    {
-      "domain": "g-fallback.whatsapp.net",
-      "ips": [
-        "57.144.253.33"
-      ],
-      "ipv4_count": 1,
-      "ipv6_count": 0,
-      "has_ips": true
-    },
-    {
-      "domain": "graph.facebook.com",
-      "ips": [
-        "2a03:2880:f343:8d:face:b00c:0:2"
+        "2a03:2880:f332:120:face:b00c:0:167"
       ],
       "ipv4_count": 0,
       "ipv6_count": 1,
       "has_ips": true
     },
     {
-      "domain": "api.fbcdn.net",
+      "domain": "blog.whatsapp.com",
       "ips": [
-        "57.144.230.141",
-        "2a03:2880:f373:8d:face:b00c:0:2"
+        "2a03:2880:f363:120:face:b00c:0:167"
       ],
-      "ipv4_count": 1,
+      "ipv4_count": 0,
       "ipv6_count": 1,
       "has_ips": true
     },
     {
-      "domain": "t.update.fbsbx.com",
+      "domain": "chat.whatsapp.com",
       "ips": [
-        "2a03:2880:f373:8d:face:b00c:0:2"
+        "2a03:2880:f373:120:face:b00c:0:167"
       ],
       "ipv4_count": 0,
       "ipv6_count": 1,
       "has_ips": true
     }
   ],
-  "domains_without_ips_count": 10,
+  "domains_without_ips_count": 11,
   "networks": {
     "ipv4": [
       "31.13.0.0/16",
