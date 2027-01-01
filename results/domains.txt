@@ -1,6 +1,6 @@
 # Domain Scanner Results
-# Generated: 2027-01-01 05:42:02
-# Total domains with IP addresses: 601
+# Generated: 2027-01-01 19:32:27
+# Total domains with IP addresses: 619
 ##################################################
 
 360.fb.com
@@ -17,6 +17,7 @@ api.fbcdn.net
 api.whatsapp.com
 api.whatsapp.net
 apmms.fb.com
+appstore.fb.com
 appstoretest.fb.com
 aprenda-dev.fb.com
 aprenda-preprod.fb.com
@@ -64,8 +65,10 @@ classof2020.fb.com
 communities.fb.com
 connect.facebook.com
 connectivity.fb.com
+content.fb.com
 contentdistributionpolicies.fb.com
 contentdistributionpolicy.fb.com
+counterspeech.fb.com
 cstools.facebook.com
 da-dk.facebookbrand-2018-dev.fb.com
 da-dk.facebookbrand-2018-preprod.fb.com
@@ -137,6 +140,7 @@ estacaohack.fb.com
 eu-dev.fb.com
 eu-preprod.fb.com
 eu.fb.com
+europeanunion.fb.com
 events.fb.com
 expresswifi.fb.com
 extern.facebook.com
@@ -144,6 +148,7 @@ external.xx.fbcdn.net
 f1-dev.fb.com
 f1-preprod.fb.com
 f1-uat.fb.com
+f1-usdev.fb.com
 f1-uspreprod.fb.com
 facebook360.fb.com
 facebookbrand-2018-dev.fb.com
@@ -158,6 +163,7 @@ facebookinnigeria.fb.com
 fb.alpha.facebook.com
 fb.alpha.facebook.comfb.alpha.facebook.com
 fb.beta.facebook.com
+fb.beta.facebook.comfb.beta.facebook.com
 fb.m.alpha.facebook.com
 fb.m.alpha.facebook.comfb.m.alpha.facebook.com
 fb.m.beta.facebook.com
@@ -167,6 +173,7 @@ formation.fb.com
 forwardtogether.fb.com
 fr.facebookbrand-2018-dev.fb.com
 fr.facebookbrand-2018-preprod.fb.com
+fr.facebookbrand-2018-release.fb.com
 fr.facebookbrand-2018.fb.com
 fr.facebookbrand-preprod.fb.com
 fr.facebookbrand-release.fb.com
@@ -191,6 +198,7 @@ hacktober.fb.com
 hardquestionstour.fb.com
 hr.facebook.com
 impara-dev.fb.com
+impara-preprod.fb.com
 impara-uat.fb.com
 impara-usdev.fb.com
 impara-uspreprod.fb.com
@@ -199,6 +207,7 @@ impara.fb.com
 in.newsroom.fb.com
 in.yearinreview.fb.com
 india.fb.com
+indiaeconomy.fb.com
 initiatives.france.fb.com
 insights.fb.com
 inspired.fb.com
@@ -209,6 +218,7 @@ interngraph.scgraph.facebook.com
 interngraph.staging.scgraph.facebook.com
 internmc.facebook.com
 istasyon.fb.com
+it.facebookbrand-2018-dev.fb.com
 it.facebookbrand-2018-preprod.fb.com
 it.facebookbrand-2018-release.fb.com
 it.facebookbrand-2018.fb.com
@@ -316,6 +326,7 @@ pl.facebookbrand-preprod.fb.com
 pl.facebookbrand-release.fb.com
 placetips.fb.com
 pmp.fb.com
+poland.fb.com
 politics.fb.com
 polska.fb.com
 post.update.fbsbx.com
@@ -357,6 +368,7 @@ s.update.fbsbx.com
 scgraph.facebook.com
 search.fb.com
 secure.alpha.facebook.com
+secure.alpha.facebook.comsecure.alpha.facebook.com
 secure.beta.facebook.com
 secure.beta.facebook.comsecure.beta.facebook.com
 secure.facebook.com
@@ -370,7 +382,6 @@ secure.prod.facebook.comsecure.prod.facebook.com
 secure.trunkstable.facebook.com
 secure.trunkstable.facebook.comsecure.trunkstable.facebook.com
 seformer.fb.com
-sha256.xz.fbcdn.netsha256.xz.fbcdn.net
 sheleadstechin.fb.com
 shemeansbusiness.fb.com
 shortwave.facebook.com
@@ -415,6 +426,7 @@ tr.facebookbrand-2018.fb.com
 tr.facebookbrand-preprod.fb.com
 tr.facebookbrand-release.fb.com
 trunkstable.facebook.com
+uk.yearinreview.fb.com
 v.whatsapp.com
 v.whatsapp.net
 vi-vn.facebookbrand-2018-dev.fb.com
@@ -436,6 +448,7 @@ www.360videos.fb.com
 www.about.fb.com
 www.access.fb.com
 www.agencies.fb.com
+www.ai.fb.com
 www.apacpolicy.fb.com
 www.apmms.fb.com
 www.aprenda-usdev.fb.com
@@ -447,6 +460,7 @@ www.aprende-preprod.fb.com
 www.aprende-uat.fb.com
 www.aprende-usdev.fb.com
 www.aprende-uspreprod.fb.com
+www.aprende-usuat.fb.com
 www.aprende.fb.com
 www.asahdigital.fb.com
 www.australia.fb.com
@@ -455,6 +469,7 @@ www.binario-f.fb.com
 www.binariof.fb.com
 www.brasil.fb.com
 www.brazil.fb.com
+www.businesspartners.fb.com
 www.careerconnections.fb.com
 www.cdp.fb.com
 www.cityguides.fb.com
@@ -516,6 +531,7 @@ www.impara-uspreprod.fb.com
 www.impara-usuat.fb.com
 www.impara.fb.com
 www.india.fb.com
+www.indiaeconomy.fb.com
 www.indonesia.fb.com
 www.insidefeed.fb.com
 www.insights.fb.com
@@ -564,6 +580,7 @@ www.shemeansbusiness.fb.com
 www.socialgood.fb.com
 www.soydigital.fb.com
 www.soydigitalcr.fb.com
+www.soydigitalmx.fb.com
 www.spain.fb.com
 www.sparkar-partners.fb.com
 www.sparkar.fb.com
@@ -593,6 +610,7 @@ your.fb.com
 yourbusinessstory.fb.com
 z.facebook.com
 zh-hans.facebookbrand-2018-dev.fb.com
+zh-hans.facebookbrand-2018-preprod.fb.com
 zh-hans.facebookbrand-2018-release.fb.com
 zh-hans.facebookbrand-2018.fb.com
 zh-hans.facebookbrand-preprod.fb.com
